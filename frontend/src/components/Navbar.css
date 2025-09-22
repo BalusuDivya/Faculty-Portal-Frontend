@@ -1,0 +1,128 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+/* Navbar Styling */
+.navbar {
+    position: fixed; /* Keeps navbar always on top */
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, #007bff, #6610f2);
+    padding: 15px 30px;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 1.4rem;
+    z-index: 1000; /* Ensures navbar stays above all content */
+}
+
+/* Add space below navbar so content isn't hidden */
+body {
+    padding-top: 70px; /* Adjust this based on navbar height */
+}
+
+/* Logo */
+.nav-logo {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+/* Navigation Links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px; /* Space between links */
+    align-items: center;
+}
+
+/* Ensure links remain horizontal on all screens */
+.nav-links li {
+    display: inline-block;
+}
+
+.nav-links a,
+.nav-links button {
+    color: white;
+    font-size: 1.4rem;
+    padding: 5px 10px;
+    transition: all 0.3s ease-in-out;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* Hover Effects */
+.nav-links a:hover,
+.nav-links button:hover {
+    color: yellow;
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 5px;
+}
+
+/* Logout Button Styling */
+.nav-button {
+    background: none;
+    color: white;
+    font-size: 1.4rem;
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.nav-button:hover {
+    color: yellow;
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 5px;
+}
+
+/* Toggle Button (for mobile) */
+.nav-toggle {
+    display: none;
+    font-size: 2.5rem;
+    cursor: pointer;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .nav-links {
+        position: absolute;
+        top: 60px; /* Adjusted to prevent overlap */
+        right: 0;
+        width: 100%;
+        background: rgba(81, 33, 238, 0.9);
+        display: flex;
+        flex-direction: column; /* Stack links vertically */
+        align-items: center; /* Center links horizontally */
+        gap: 15px;
+        padding: 10px;
+        transform: translateX(100%);
+        transition: transform 0.3s ease-in-out;
+    }
+
+    .nav-links.open {
+        transform: translateX(0);
+    }
+
+    .nav-toggle {
+        display: block;
+    }
+}
+
+/* Success Alert */
+.success-alert {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: bold;
+}

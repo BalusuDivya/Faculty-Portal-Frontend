@@ -1,0 +1,121 @@
+/* Reset Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Centering the Form */
+.signup-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, white, #8ac0f6); /* Light blue gradient */
+}
+
+/* Signup Box */
+.signup-box {
+    background: rgba(255, 255, 255, 0.3); /* Transparent white background */
+    padding: 40px;
+    width: 450px; /* Increased width */
+    border-radius: 15px;
+    box-shadow: 3px 4px 20px rgba(173, 216, 230, 0.3); /* Light blue shadow */
+    text-align: center;
+    backdrop-filter: blur(10px); /* Adds a blur effect to the background */
+    border: 3px solid rgba(255, 255, 255, 0.3); /* Light border for a glass effect */
+}
+
+/* Form Heading */
+.signup-box h1 {
+    margin-bottom: 25px;
+    color: #333;
+    font-size: 2rem; /* Increased font size */
+}
+
+/* Input Group */
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    font-size: 16px; /* Increased font size */
+    font-weight: bold;
+    color: #555;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 12px; /* Increased padding */
+    border: 1px solid #ccc;
+    border-radius: 8px; /* Rounded corners */
+    font-size: 16px;
+    margin-top: 8px;
+    transition: 0.3s;
+    background-color: rgba(255, 255, 255, 0.9); /* Slightly transparent background */
+}
+
+.input-group input:focus,
+.input-group select:focus {
+    border-color: #4da6ff; /* Light blue border on focus */
+    outline: none;
+    box-shadow: 0 0 8px rgba(77, 166, 255, 0.5); /* Light blue glow effect */
+}
+
+/* Signup Button */
+.signup-btn {
+    width: 100%;
+    padding: 12px; /* Increased padding */
+    background: #1589fe; /* Light blue background */
+    border: none;
+    color: white;
+    font-size: 18px; /* Increased font size */
+    font-weight: bold;
+    border-radius: 8px; /* Rounded corners */
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.signup-btn:hover {
+    background: #3385ff; /* Slightly darker blue on hover */
+    transform: scale(1.02); /* Slight scale effect */
+}
+
+/* Login Link */
+.login-link {
+    margin-top: 20px;
+    font-size: 16px; /* Increased font size */
+}
+
+.login-link a {
+    color: #4da6ff; /* Light blue link */
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 500px) {
+    .signup-box {
+        width: 90%;
+        padding: 30px;
+    }
+
+    .signup-box h1 {
+        font-size: 1.8rem; /* Adjusted font size for smaller screens */
+    }
+
+    .input-group input,
+    .input-group select {
+        padding: 10px; /* Adjusted padding for smaller screens */
+    }
+
+    .signup-btn {
+        padding: 10px; /* Adjusted padding for smaller screens */
+    }
+}
